@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/scene/1080p30/partial_movie_files/CPUvsGPU/336362344_1337622522_223132457.mp4'
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/scene/1080p30/partial_movie_files/CPUvsGPU/757880501_760357603_1156141872.mp4'
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/scene/1080p30/partial_movie_files/CPUvsGPU/757880501_2844360058_2093495397.mp4'

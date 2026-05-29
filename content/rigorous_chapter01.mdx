@@ -1,0 +1,46 @@
+import { Math, Animation, ShaderDiagram } from './components';
+
+# Chapter 01: The Mathematical Fragment
+
+## I. The Fragment Function
+
+At the core of modern computer graphics lies a single, elegant mathematical transformation. We define a shader not as a program, but as a **pure function** $f$:
+
+$$
+f: \mathbb{R}^2 \to [0, 1]^4
+$$
+
+Where the domain is the coordinate space of the screen $st \in [0, 1]^2$, and the codomain is the RGBA color space.
+
+<Animation 
+  src="../math_anim/media/videos/rigorous_shader/1080p30/FragmentShaderScene.mp4" 
+  caption="Visualizing the transformation from coordinate space to color manifold."
+/>
+
+## II. Coordinate Normalization
+
+To ensure device independence, we normalize the raw pixel coordinates $gl\_FragCoord$ using the resolution of the viewport $u\_resolution$:
+
+$$
+st = \frac{gl\_FragCoord.xy}{u\_resolution.xy}
+$$
+
+This normalization allows our mathematical "paints" to behave identically whether they are rendered on a mobile screen or a 4K monitor.
+
+<ShaderDiagram 
+  src="./textbook_diagram.svg" 
+  labels={["st.x", "st.y", "Normalized Thread Grid"]}
+/>
+
+## III. The Parallel Constraint
+
+The "SIGGRAPH Rigor" of this architecture comes from its massive parallelization. In a typical $1920 \times 1080$ viewport, the GPU executes this function $2,073,600$ times **simultaneously** per frame.
+
+### Constituent Properties of the Fragment:
+1. **Locality**: Each invocation of $f(st)$ is independent.
+2. **Determinism**: Given the same $st$ and uniforms, $f$ must return the same color.
+3. **Statelessness**: The GPU does not preserve the value of $f(st)_{t-1}$ for frame $t$.
+
+---
+
+*This textbook section was procedurally generated using Manim (Python/Pydantic) for animations and Nim for SVG trace-architectures.*

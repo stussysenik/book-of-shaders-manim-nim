@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/rigorous_shader/1080p30/partial_movie_files/FragmentShaderScene/1906319015_2435702816_590543489.mp4'
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/rigorous_shader/1080p30/partial_movie_files/FragmentShaderScene/2792752594_3031334586_3080335520.mp4'
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/rigorous_shader/1080p30/partial_movie_files/FragmentShaderScene/4178299577_1559186853_2016745063.mp4'
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/rigorous_shader/1080p30/partial_movie_files/FragmentShaderScene/1117169806_1913947832_1608635270.mp4'
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/rigorous_shader/1080p30/partial_movie_files/FragmentShaderScene/228918722_3750001003_1608635270.mp4'
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/rigorous_shader/1080p30/partial_movie_files/FragmentShaderScene/3974188113_1369233738_883462382.mp4'
+file 'file:/Users/s3nik/Desktop/book-of-shaders-manim-nim/math_anim/media/videos/rigorous_shader/1080p30/partial_movie_files/FragmentShaderScene/3763807181_1549985271_4029225447.mp4'
